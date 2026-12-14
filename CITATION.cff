@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Kubernetes Secure Configuration"
+abstract: "A hardened Kubernetes deployment with a default-deny network policy and an automated policy check."
+type: software
+authors:
+  - family-names: Wainaina
+    given-names: Peter
+repository-code: "https://github.com/dr-peterwainaina/k8s-secure-config"
+license: MIT
+version: "1.0.0"
